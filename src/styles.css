@@ -1,6 +1,6 @@
 @import "tailwindcss" source(none);
-@source "../src";
 @import "tw-animate-css";
+@source "../src";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -32,6 +32,20 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-ring-offset-background: var(--background);
+  --color-whatsapp: oklch(0.72 0.16 145);
+  --color-contact-link: oklch(0.4 0.1 180);
+  --color-rating: oklch(0.78 0.15 85);
+  --color-hero-mist: oklch(0.85 0.1 185 / 0.5);
+  --color-hero-leaf: oklch(0.88 0.08 150 / 0.5);
+  --color-hero-sky: oklch(0.9 0.06 220 / 0.4);
+  --color-heading-start: oklch(0.55 0.13 185);
+  --color-heading-end: oklch(0.55 0.13 150);
+  --color-heading-highlight: oklch(0.85 0.13 180 / 0.5);
+  --color-image-shade: oklch(0.2 0.04 190 / 0.3);
+  --color-pet-badge: oklch(0.85 0.13 150 / 0.5);
+  --color-pet-badge-foreground: oklch(0.45 0.13 150);
+  --color-safety-badge: oklch(0.85 0.1 190 / 0.6);
+  --color-safety-badge-foreground: oklch(0.4 0.12 190);
   --color-beige: var(--beige);
   --color-turquoise: var(--turquoise);
   --color-sky: var(--sky);
@@ -44,27 +58,27 @@
   --radius: 1rem;
 
   /* Soft, warm veterinary palette */
-  --background: oklch(0.99 0.008 95);          /* soft white w/ warm tint */
-  --foreground: oklch(0.22 0.03 200);          /* deep teal-ink */
+  --background: oklch(0.99 0.008 95); /* soft white w/ warm tint */
+  --foreground: oklch(0.22 0.03 200); /* deep teal-ink */
 
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.22 0.03 200);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.22 0.03 200);
 
-  --primary: oklch(0.72 0.11 180);             /* light turquoise */
+  --primary: oklch(0.72 0.11 180); /* light turquoise */
   --primary-foreground: oklch(0.99 0.005 180);
 
-  --secondary: oklch(0.95 0.03 140);           /* soft green */
+  --secondary: oklch(0.95 0.03 140); /* soft green */
   --secondary-foreground: oklch(0.28 0.05 180);
 
-  --muted: oklch(0.96 0.012 90);               /* warm beige tint */
+  --muted: oklch(0.96 0.012 90); /* warm beige tint */
   --muted-foreground: oklch(0.48 0.02 200);
 
-  --accent: oklch(0.86 0.08 200);              /* subtle blue */
+  --accent: oklch(0.86 0.08 200); /* subtle blue */
   --accent-foreground: oklch(0.22 0.04 200);
 
-  --destructive: oklch(0.62 0.20 27);
+  --destructive: oklch(0.62 0.2 27);
   --destructive-foreground: oklch(0.99 0.005 0);
 
   --border: oklch(0.92 0.012 150);
@@ -74,12 +88,17 @@
   --beige: oklch(0.94 0.03 80);
   --turquoise: oklch(0.78 0.12 190);
   --sky: oklch(0.86 0.07 220);
-  --leaf: oklch(0.82 0.10 150);
+  --leaf: oklch(0.82 0.1 150);
 
-  --gradient-hero: linear-gradient(135deg, oklch(0.97 0.02 90) 0%, oklch(0.94 0.05 175) 60%, oklch(0.90 0.07 200) 100%);
+  --gradient-hero: linear-gradient(
+    135deg,
+    oklch(0.97 0.02 90) 0%,
+    oklch(0.94 0.05 175) 60%,
+    oklch(0.9 0.07 200) 100%
+  );
   --gradient-soft: linear-gradient(135deg, oklch(0.97 0.03 140) 0%, oklch(0.95 0.05 190) 100%);
-  --gradient-cta: linear-gradient(135deg, oklch(0.72 0.12 185) 0%, oklch(0.78 0.10 155) 100%);
-  --shadow-soft: 0 10px 40px -10px oklch(0.55 0.10 190 / 0.18);
+  --gradient-cta: linear-gradient(135deg, oklch(0.72 0.12 185) 0%, oklch(0.78 0.1 155) 100%);
+  --shadow-soft: 0 10px 40px -10px oklch(0.55 0.1 190 / 0.18);
   --shadow-glow: 0 20px 60px -20px oklch(0.65 0.13 185 / 0.35);
 }
 
@@ -105,11 +124,21 @@
 }
 
 @layer utilities {
-  .bg-gradient-hero { background: var(--gradient-hero); }
-  .bg-gradient-soft { background: var(--gradient-soft); }
-  .bg-gradient-cta { background: var(--gradient-cta); }
-  .shadow-soft { box-shadow: var(--shadow-soft); }
-  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .bg-gradient-soft {
+    background: var(--gradient-soft);
+  }
+  .bg-gradient-cta {
+    background: var(--gradient-cta);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
 
   .glass {
     background: color-mix(in oklab, white 70%, transparent);
@@ -118,24 +147,214 @@
     border: 1px solid color-mix(in oklab, white 60%, transparent);
   }
 
-  .text-balance { text-wrap: balance; }
+  .text-balance {
+    text-wrap: balance;
+  }
 }
 
 @keyframes float-slow {
-  0%, 100% { transform: translateY(0) translateX(0); }
-  50% { transform: translateY(-30px) translateX(20px); }
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(-30px) translateX(20px);
+  }
 }
-.animate-float-slow { animation: float-slow 12s ease-in-out infinite; }
+.animate-float-slow {
+  animation: float-slow 12s ease-in-out infinite;
+}
 
 @keyframes float-reverse {
-  0%, 100% { transform: translateY(0) translateX(0); }
-  50% { transform: translateY(20px) translateX(-25px); }
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(20px) translateX(-25px);
+  }
 }
-.animate-float-reverse { animation: float-reverse 14s ease-in-out infinite; }
+.animate-float-reverse {
+  animation: float-reverse 14s ease-in-out infinite;
+}
 
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 oklch(0.72 0.16 145 / 0.5); }
-  70% { box-shadow: 0 0 0 18px oklch(0.72 0.16 145 / 0); }
-  100% { box-shadow: 0 0 0 0 oklch(0.72 0.16 145 / 0); }
+  0% {
+    box-shadow: 0 0 0 0 oklch(0.72 0.16 145 / 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 18px oklch(0.72 0.16 145 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 oklch(0.72 0.16 145 / 0);
+  }
 }
-.animate-pulse-ring { animation: pulse-ring 2.2s infinite; }
+.animate-pulse-ring {
+  animation: pulse-ring 2.2s infinite;
+}
+
+/* Shared sizing preserves the existing one-page visual identity. */
+.site-container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+.clinic-site {
+  overflow-x: clip;
+}
+.clinic-site main,
+.clinic-site section,
+.clinic-site footer {
+  min-width: 0;
+}
+.clinic-site h1,
+.clinic-site h2,
+.clinic-site h3,
+.clinic-site p {
+  overflow-wrap: anywhere;
+  letter-spacing: 0;
+}
+.clinic-site section[id] {
+  scroll-margin-top: 7rem;
+}
+.clinic-site .hero-title {
+  overflow-wrap: normal;
+}
+.hero-title {
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+.section-title,
+.about-title,
+.contact-title {
+  font-size: 1.875rem;
+  line-height: 1.2;
+}
+.section-space {
+  padding-block: 4rem;
+}
+.section-grid {
+  margin-top: 2rem;
+}
+.map-space {
+  padding-bottom: 4rem;
+}
+.map-frame {
+  height: 20rem;
+}
+.hero-actions a {
+  min-height: 3rem;
+  justify-content: center;
+  min-width: 0;
+  text-align: center;
+}
+.mobile-navigation {
+  max-height: calc(100dvh - 7rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.floating-right {
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: max(1rem, env(safe-area-inset-right));
+}
+.floating-left {
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  left: max(1rem, env(safe-area-inset-left));
+}
+.floating-top {
+  bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 4.5rem);
+  right: max(1rem, env(safe-area-inset-right));
+}
+.gallery-lightbox {
+  width: calc(100% - 2rem);
+  max-width: 70rem;
+  max-height: calc(100dvh - 2rem);
+  border-radius: var(--radius);
+}
+.lightbox-image {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  max-height: calc(100dvh - 6rem);
+  object-fit: contain;
+}
+.clinic-site a:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+}
+@media (min-width: 640px) {
+  .site-container {
+    padding-inline: 1.5rem;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .section-title,
+  .about-title,
+  .contact-title {
+    font-size: 2.25rem;
+  }
+  .section-space {
+    padding-block: 5rem;
+  }
+  .section-grid {
+    margin-top: 3rem;
+  }
+  .map-space {
+    padding-bottom: 5rem;
+  }
+  .map-frame {
+    height: 25rem;
+  }
+}
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+}
+@media (min-width: 1024px) {
+  .site-container {
+    padding-inline: 2rem;
+  }
+  .hero-title {
+    font-size: 2.625rem;
+  }
+  .section-title,
+  .contact-title {
+    font-size: 3rem;
+  }
+  .section-space {
+    padding-block: 7rem;
+  }
+  .section-grid {
+    margin-top: 3.5rem;
+  }
+  .map-space {
+    padding-bottom: 7rem;
+  }
+  .map-frame {
+    height: 28.125rem;
+  }
+  .floating-right,
+  .floating-top {
+    right: 1.5rem;
+  }
+}
+@media (min-width: 1280px) {
+  .hero-title {
+    font-size: 3.25rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

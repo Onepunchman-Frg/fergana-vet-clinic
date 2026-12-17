@@ -314,7 +314,7 @@ function Hero() {
             <h1 className="hero-title mt-6 text-balance font-display font-extrabold">
               Профессиональная{" "}
               <span className="relative">
-                <span className="relative z-10 bg-gradient-to-r from-heading-start to-heading-end bg-clip-text text-transparent">
+                <span className="relative z-10 bg-linear-to-r from-heading-start to-heading-end bg-clip-text text-transparent">
                   ветеринарная помощь
                 </span>
                 <span className="absolute inset-x-0 bottom-1 h-3 -z-0 bg-heading-highlight rounded" />
@@ -384,7 +384,7 @@ function Hero() {
                 height={1152}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-image-shade to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-image-shade to-transparent" />
             </div>
 
             {/* Floating cards */}
@@ -480,7 +480,7 @@ function About() {
               />
             </div>
             <div className="absolute bottom-4 right-4 glass rounded-2xl p-4 sm:p-5 shadow-glow max-w-[220px]">
-              <div className="text-4xl font-extrabold bg-gradient-to-br from-heading-start to-heading-end bg-clip-text text-transparent">
+              <div className="text-4xl font-extrabold bg-linear-to-br from-heading-start to-heading-end bg-clip-text text-transparent">
                 10+
               </div>
               <div className="text-sm text-muted-foreground">лет опыта в ветеринарии</div>
@@ -596,7 +596,7 @@ function Services() {
                 <Button
                   asChild
                   variant="link"
-                  className="mt-5 h-auto justify-start p-0 font-semibold text-primary sm:opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
+                  className="mt-5 h-auto justify-start p-0 font-semibold text-primary [@media(hover:hover)]:opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
                 >
                   <a href="#contact">
                     Записаться{" "}
@@ -776,7 +776,7 @@ function Gallery() {
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-foreground/50 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+                <div className="absolute inset-0 bg-linear-to-t from-foreground/50 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
                 <div className="absolute bottom-3 left-3 right-3 translate-y-3 text-left text-sm font-semibold text-primary-foreground opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                   {img.alt}
                 </div>

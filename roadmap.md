@@ -1,6 +1,6 @@
-# Phase 1 — Website audit and responsive improvements
+# Осталось сделать
 
-- [ ] Audit the existing architecture, sections, and interactive controls.
-- [ ] Check all twelve requested viewport widths and fix layout issues without redesigning.
-- [ ] Verify navigation, gallery, contact links, images, and floating actions.
-- [ ] Record audit results and maintenance guidance.
+- [ ] Заполнить места со знаком ⚠️ (список — в `README.md`).
+- [ ] Купить хостинг и домен, указать домен в `src/config/site.ts`.
+- [ ] Собрать и загрузить сайт, включить SSL.
+- [ ] Добавить сайт в Google Search Console и Яндекс Вебмастер.

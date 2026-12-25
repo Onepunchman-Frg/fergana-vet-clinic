@@ -9,6 +9,8 @@ export const getRouter = () => {
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
+    // Адреса /uz/ и /en/ — как в canonical и sitemap.xml.
+    trailingSlash: "always",
     defaultPreloadStaleTime: 0,
   });
 

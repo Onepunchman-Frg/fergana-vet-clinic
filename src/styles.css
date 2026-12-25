@@ -1,5 +1,6 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
+@import "@fontsource-variable/manrope";
 @source "../src";
 
 @custom-variant dark (&:is(.dark *));
@@ -50,8 +51,8 @@
   --color-turquoise: var(--turquoise);
   --color-sky: var(--sky);
   --color-leaf: var(--leaf);
-  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
@@ -214,7 +215,8 @@
   overflow-wrap: anywhere;
   letter-spacing: 0;
 }
-.clinic-site section[id] {
+.clinic-site section[id],
+.clinic-site #prices {
   scroll-margin-top: 7rem;
 }
 .clinic-site .hero-title {
@@ -235,6 +237,9 @@
 }
 .section-grid {
   margin-top: 2rem;
+}
+.price-list {
+  margin-top: 4rem;
 }
 .map-space {
   padding-bottom: 4rem;

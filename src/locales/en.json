@@ -1,0 +1,154 @@
+{
+  "seo": {
+    "title": "Dr. Abdulaziz Veterinary Clinic — Fergana",
+    "description": "Professional veterinary care in Fergana: treatment, vaccination, surgery, laboratory diagnostics, X-ray and ultrasound. More than {years} years of experience."
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "prices": "Prices",
+    "why": "Why us",
+    "team": "Our vets",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "contact": "Contact"
+  },
+  "common": {
+    "tagline": "Vet clinic · Fergana",
+    "call": "Call us",
+    "book": "Book a visit",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNavigation": "Main menu",
+    "language": "Site language",
+    "close": "Close",
+    "enlarge": "Enlarge",
+    "toTop": "Back to top",
+    "writeWhatsapp": "Message us on WhatsApp"
+  },
+  "hero": {
+    "badge": "A modern veterinary clinic in Fergana",
+    "title": "Professional *veterinary care* in Fergana",
+    "text": "Treatment, diagnostics, surgery and vaccination, with care for your pets and more than {years} years of experience.",
+    "call": "Call now",
+    "book": "Book an appointment",
+    "badges": {
+      "experience": { "title": "{years}+ years", "text": "of experience" },
+      "equipment": { "title": "Modern", "text": "equipment" },
+      "care": { "title": "Caring", "text": "approach" }
+    },
+    "petsCard": { "label": "Pets a year", "value": "{pets}+" },
+    "safetyCard": { "label": "Safety", "value": "Certified" }
+  },
+  "about": {
+    "eyebrow": "About the clinic",
+    "title": "🐾 {clinic}",
+    "lead": "👨‍⚕️ A veterinarian with more than {years} years of experience.",
+    "text": "We treat every pet as a member of the family. We use modern methods of diagnosis and treatment, keep improving our skills and create a calm, comfortable environment for your companions.",
+    "experience": "years of veterinary experience",
+    "features": {
+      "care": { "title": "Care", "text": "An individual approach to every animal" },
+      "experience": { "title": "Experience", "text": "Hundreds of successfully treated pets" },
+      "technology": { "title": "Technology", "text": "Modern equipment and methods" },
+      "speed": { "title": "Speed", "text": "Prompt consultations and visits" }
+    }
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "title": "A full range of *veterinary care*",
+    "text": "Everything your pets need to stay healthy, in one place."
+  },
+  "prices": {
+    "title": "Price list",
+    "text": "The vet will confirm the final cost after an examination.",
+    "onRequest": "Price on request",
+    "from": "from {price}",
+    "currency": "UZS"
+  },
+  "why": {
+    "eyebrow": "Why choose us",
+    "title": "Trust that is *well earned*",
+    "items": {
+      "experience": {
+        "title": "{years}+ years of experience",
+        "text": "Deep knowledge and hundreds of successful cases."
+      },
+      "equipment": {
+        "title": "Modern equipment",
+        "text": "Ultrasound, X-ray and laboratory tests."
+      },
+      "care": {
+        "title": "Caring approach",
+        "text": "We look after every pet as if it were our own."
+      },
+      "diagnostics": {
+        "title": "Accurate diagnostics",
+        "text": "Correct diagnoses and effective treatment."
+      },
+      "speed": { "title": "Prompt consultations", "text": "Minimum waiting, maximum attention." },
+      "comfort": {
+        "title": "Comfortable setting",
+        "text": "A calm and cosy environment for animals."
+      }
+    }
+  },
+  "team": {
+    "eyebrow": "Our team",
+    "title": "Vets you can *trust with your pets*",
+    "qualifications": "Qualifications"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Take a look inside our *clinic*",
+    "text": "Modern rooms, caring specialists and happy pets."
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "Words of *gratitude* from our clients",
+    "rating": "Rating: {rating} out of 5",
+    "source": { "google": "Review on Google Maps", "yandex": "Review on Yandex Maps" },
+    "all": { "google": "All reviews on Google Maps", "yandex": "All reviews on Yandex Maps" }
+  },
+  "faq": {
+    "eyebrow": "Questions and answers",
+    "title": "Frequently asked *questions*"
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title": "Your pet’s health is our top priority",
+    "text": "Call us now or write on WhatsApp. We will answer your questions and help you book a convenient time.",
+    "call": "Call the clinic",
+    "whatsapp": "Open WhatsApp",
+    "directions": "How to find us"
+  },
+  "map": {
+    "title": "Clinic on the map",
+    "directionsGoogle": "Directions in Google Maps",
+    "directionsYandex": "Directions in Yandex Maps",
+    "openGoogle": "Open Google Maps",
+    "openYandex": "Open Yandex Maps",
+    "addressByPhone": "Please call us for the exact address."
+  },
+  "footer": {
+    "slogan": "Caring for the health of your pets",
+    "rights": "All rights reserved.",
+    "social": "Follow us"
+  },
+  "days": {
+    "Mo": "Mon",
+    "Tu": "Tue",
+    "We": "Wed",
+    "Th": "Thu",
+    "Fr": "Fri",
+    "Sa": "Sat",
+    "Su": "Sun"
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundText": "This page does not exist or has been moved.",
+    "home": "Go home",
+    "errorTitle": "This page did not load",
+    "errorText": "Something went wrong. Refresh the page or go back home.",
+    "retry": "Try again"
+  }
+}

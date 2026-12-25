@@ -1,5 +1,7 @@
 # Phase 1 — Responsive website audit
 
+> Historical record of the first phase. File locations and the language/map notes below have since changed; see `README.md`.
+
 ## Existing project
 
 The website is a single Russian-language TanStack Start page (`src/routes/index.tsx`). Its existing section components are Nav, Hero, About, Services, Why, Gallery, Testimonials, Contact, MapSection, and Footer. Shared controls live in `src/components/ui`, sizing and visual tokens in `src/styles.css`, and bundled clinic/pet images in `src/assets`.

@@ -1,0 +1,151 @@
+{
+  "seo": {
+    "title": "Doktor Abdulaziz veterinariya klinikasi — Farg‘ona",
+    "description": "Farg‘onada professional veterinariya yordami: davolash, emlash, jarrohlik, laboratoriya diagnostikasi, rentgen va UTT. {years} yildan ortiq tajriba."
+  },
+  "nav": {
+    "about": "Klinika haqida",
+    "services": "Xizmatlar",
+    "prices": "Narxlar",
+    "why": "Afzalliklar",
+    "team": "Shifokorlar",
+    "gallery": "Galereya",
+    "reviews": "Sharhlar",
+    "contact": "Aloqa"
+  },
+  "common": {
+    "tagline": "Vetklinika · Farg‘ona",
+    "call": "Qo‘ng‘iroq qilish",
+    "book": "Yozilish",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "mainNavigation": "Asosiy menyu",
+    "language": "Sayt tili",
+    "close": "Yopish",
+    "enlarge": "Kattalashtirish",
+    "toTop": "Yuqoriga",
+    "writeWhatsapp": "WhatsApp orqali yozish"
+  },
+  "hero": {
+    "badge": "Farg‘onadagi zamonaviy veterinariya klinikasi",
+    "title": "Farg‘onada professional *veterinariya yordami*",
+    "text": "Davolash, diagnostika, jarrohlik va emlash — hayvonlaringizga g‘amxo‘rlik va {years} yildan ortiq tajriba bilan.",
+    "call": "Hozir qo‘ng‘iroq qiling",
+    "book": "Qabulga yozilish",
+    "badges": {
+      "experience": { "title": "{years}+ yil", "text": "tajriba" },
+      "equipment": { "title": "Zamonaviy", "text": "uskunalar" },
+      "care": { "title": "G‘amxo‘r", "text": "yondashuv" }
+    },
+    "petsCard": { "label": "Yiliga hayvonlar", "value": "{pets}+" },
+    "safetyCard": { "label": "Xavfsizlik", "value": "Sertifikatlangan" }
+  },
+  "about": {
+    "eyebrow": "Klinika haqida",
+    "title": "🐾 {clinic}",
+    "lead": "👨‍⚕️ {years} yildan ortiq ish tajribasiga ega veterinar shifokor.",
+    "text": "Biz har bir hayvonga oila a’zosidek munosabatda bo‘lamiz. Zamonaviy diagnostika va davolash usullaridan foydalanamiz, malakamizni doimiy oshirib boramiz hamda sevimli hayvonlaringiz uchun qulay va osoyishta muhit yaratamiz.",
+    "experience": "yillik veterinariya tajribasi",
+    "features": {
+      "care": { "title": "G‘amxo‘rlik", "text": "Har bir hayvonga individual yondashuv" },
+      "experience": { "title": "Tajriba", "text": "Muvaffaqiyatli davolangan yuzlab hayvonlar" },
+      "technology": { "title": "Texnologiyalar", "text": "Zamonaviy uskuna va usullar" },
+      "speed": { "title": "Tezkorlik", "text": "Tezkor maslahat va qabul" }
+    }
+  },
+  "services": {
+    "eyebrow": "Xizmatlarimiz",
+    "title": "To‘liq *veterinariya yordami*",
+    "text": "Hayvonlaringiz salomatligi uchun zarur bo‘lgan hamma narsa — bir joyda."
+  },
+  "prices": {
+    "title": "Narxlar ro‘yxati",
+    "text": "Yakuniy narxni shifokor ko‘rikdan so‘ng aytadi.",
+    "onRequest": "Narxi so‘rov bo‘yicha",
+    "from": "{price}dan",
+    "currency": "so‘m"
+  },
+  "why": {
+    "eyebrow": "Nega bizni tanlashadi",
+    "title": "Munosib *ishonch*",
+    "items": {
+      "experience": {
+        "title": "{years}+ yillik tajriba",
+        "text": "Chuqur bilim va yuzlab muvaffaqiyatli holatlar."
+      },
+      "equipment": {
+        "title": "Zamonaviy uskunalar",
+        "text": "UTT, rentgen va laboratoriya tekshiruvlari."
+      },
+      "care": { "title": "G‘amxo‘r yondashuv", "text": "Har bir hayvonga o‘zimiznikidek e’tibor." },
+      "diagnostics": {
+        "title": "Aniq diagnostika",
+        "text": "To‘g‘ri tashxis va samarali davolash."
+      },
+      "speed": { "title": "Tezkor maslahatlar", "text": "Kam kutish, ko‘p e’tibor." },
+      "comfort": { "title": "Qulay muhit", "text": "Hayvonlar uchun osoyishta va shinam sharoit." }
+    }
+  },
+  "team": {
+    "eyebrow": "Bizning jamoa",
+    "title": "Hayvonlarni *ishonib topshiradigan* shifokorlar",
+    "qualifications": "Malaka"
+  },
+  "gallery": {
+    "eyebrow": "Galereya",
+    "title": "*Klinikamizga* nazar tashlang",
+    "text": "Zamonaviy xonalar, g‘amxo‘r mutaxassislar va baxtli hayvonlar."
+  },
+  "reviews": {
+    "eyebrow": "Sharhlar",
+    "title": "Mijozlarimizning *minnatdorchilik* so‘zlari",
+    "rating": "Baho: 5 dan {rating}",
+    "source": { "google": "Google Maps’dagi sharh", "yandex": "Yandex Xaritalardagi sharh" },
+    "all": {
+      "google": "Google Maps’dagi barcha sharhlar",
+      "yandex": "Yandex Xaritalardagi barcha sharhlar"
+    }
+  },
+  "faq": {
+    "eyebrow": "Savol va javoblar",
+    "title": "Ko‘p beriladigan *savollar*"
+  },
+  "contact": {
+    "eyebrow": "Biz bilan bog‘laning",
+    "title": "Hayvoningiz salomatligi — bizning asosiy ustuvorligimiz",
+    "text": "Hoziroq qo‘ng‘iroq qiling yoki WhatsApp orqali yozing — barcha savollarga javob beramiz va qulay vaqtga yozilishga yordam beramiz.",
+    "call": "Klinikaga qo‘ng‘iroq qilish",
+    "whatsapp": "WhatsApp’ni ochish",
+    "directions": "Qanday borish mumkin"
+  },
+  "map": {
+    "title": "Klinika xaritada",
+    "directionsGoogle": "Google Maps’da yo‘nalish",
+    "directionsYandex": "Yandex Xaritalarda yo‘nalish",
+    "openGoogle": "Google Maps’ni ochish",
+    "openYandex": "Yandex Xaritalarni ochish",
+    "addressByPhone": "Aniq manzilni telefon orqali so‘rang."
+  },
+  "footer": {
+    "slogan": "Hayvonlaringiz salomatligiga g‘amxo‘rlik bilan",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "social": "Ijtimoiy tarmoqlarda"
+  },
+  "days": {
+    "Mo": "Du",
+    "Tu": "Se",
+    "We": "Chor",
+    "Th": "Pay",
+    "Fr": "Ju",
+    "Sa": "Sha",
+    "Su": "Yak"
+  },
+  "errors": {
+    "notFoundTitle": "Sahifa topilmadi",
+    "notFoundText": "Bunday sahifa yo‘q yoki u ko‘chirilgan.",
+    "home": "Bosh sahifaga",
+    "errorTitle": "Sahifa yuklanmadi",
+    "errorText": "Nimadir xato ketdi. Sahifani yangilang yoki bosh sahifaga qayting.",
+    "retry": "Qayta urinish"
+  }
+}

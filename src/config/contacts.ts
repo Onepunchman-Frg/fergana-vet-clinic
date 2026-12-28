@@ -32,20 +32,27 @@ export const contacts = {
    * ⚠️ ЗАПОЛНИТЬ: улица и дом. null = показывать только город.
    * Пример: { ru: "ул. …, 1", uz: "… ko‘chasi, 1", en: "1 … Street" }
    */
-  street: null as Localized | null,
+  street: { 
+    ru: "ул. Сахибкирана Тимура, 53", 
+    uz: "Sohibqiron Temur ko‘chasi, 53", 
+    en: "53 Sahibqiran Timur Street" 
+  } satisfies Localized | null,
 
   /**
    * ⚠️ ЗАПОЛНИТЬ: график работы. Пустой список = не показывать.
    * Пример: [{ from: "Mo", to: "Fr", opens: "09:00", closes: "18:00" }]
    */
-  hours: [] as WorkingHours[],
+  hours: [
+    { from: "Mo", to: "Sa", opens: "10:00", closes: "23:00" },
+    { from: "Su", to: "Su", opens: "11:00", closes: "18:00" },
+  ] as WorkingHours[],
 
   /**
    * ⚠️ ЗАПОЛНИТЬ: точные координаты клиники. null = на карте только город.
    * Как узнать: правый клик по зданию в Google Maps → первая строка меню.
    * Пример формата: { lat: 40.123456, lng: 71.123456 }
    */
-  coordinates: null as { lat: number; lng: number } | null,
+  coordinates: null as { lat: 40.375310; lng: 71.784320 } | null,
 
   /** Что искать на картах, пока координаты не указаны. */
   mapFallbackQuery: "Fergana, Uzbekistan",

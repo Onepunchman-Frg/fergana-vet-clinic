@@ -34,16 +34,6 @@ export const staff: StaffMember[] = [
     qualifications: [],
   },
   {
-    // ⚠️ ШАБЛОН: скопируйте блок, заполните и поставьте published: true
-    published: false,
-    name: { ru: "[Имя Фамилия]", uz: "[Ism Familiya]", en: "[Full name]" },
-    position: { ru: "[Должность]", uz: "[Lavozim]", en: "[Position]" },
-    photo: null,
-    bio: { ru: "[О сотруднике]", uz: "[Xodim haqida]", en: "[Short bio]" },
-    experience: { ru: "[Опыт]", uz: "[Tajriba]", en: "[Experience]" },
-    qualifications: [{ ru: "[Диплом]", uz: "[Diplom]", en: "[Qualification]" }],
-  },
-  {
     published: true,
     // ⚠️ УТОЧНИТЬ: полное имя, фото, биографию и дипломы
     name: { ru: "Доктор Тамара", uz: "Doktor Tamara", en: "Dr. Tamara" },

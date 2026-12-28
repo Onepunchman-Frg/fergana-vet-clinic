@@ -7,7 +7,7 @@ export interface Stat {
   label: Localized;
 }
 
-/** ⚠️ ПРОВЕРИТЬ: цифры перенесены со старой версии сайта. Неподтверждённые удалите. */
+/** Цифры на зелёной плашке. Указывайте только то, что можете подтвердить. */
 export const stats: Stat[] = [
   {
     value: site.yearsOfExperience,
@@ -20,17 +20,8 @@ export const stats: Stat[] = [
     label: { ru: "питомцев в год", uz: "hayvon har yili", en: "pets a year" },
   },
   {
-    value: 98,
-    suffix: "%",
-    label: { ru: "довольных клиентов", uz: "mamnun mijozlar", en: "satisfied clients" },
-  },
-  {
-    value: 24,
+    value: 7,
     suffix: "/7",
-    label: {
-      ru: "поддержка по телефону",
-      uz: "telefon orqali yordam",
-      en: "phone support",
-    },
+    label: { ru: "без выходных", uz: "dam olish kunlarisiz", en: "open every day" },
   },
 ];

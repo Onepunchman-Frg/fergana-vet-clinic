@@ -1,0 +1,47 @@
+# Проверяет сборку в каждом pull request и публикует сайт после изменений в main.
+# Настройка доступа к хостингу описана в README.md, раздел «Автозагрузка».
+name: Сборка и публикация сайта
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DEPLOY: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && secrets.FTP_HOST != '' && secrets.FTP_USER != '' && secrets.FTP_PASSWORD != '' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - run: bun install --frozen-lockfile
+      - name: Проверка типов и переводов
+        run: bun run typecheck
+      - name: Сборка
+        run: bun run build
+      - name: Загрузка на хостинг
+        if: env.DEPLOY == 'true'
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ vars.FTP_DIR }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq lftp
+          ./scripts/deploy-ftp.sh
+      - name: Загрузка пропущена
+        if: env.DEPLOY != 'true' && github.ref == 'refs/heads/main'
+        run: echo "::notice::Сайт собран, но не загружен. Добавьте секреты FTP_HOST, FTP_USER и FTP_PASSWORD (см. README.md)."

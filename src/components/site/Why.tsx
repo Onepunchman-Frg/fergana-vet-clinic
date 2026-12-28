@@ -78,7 +78,7 @@ export function Why() {
         {stats.length > 0 && (
           <Reveal className="section-grid grid grid-cols-2 gap-x-3 gap-y-8 rounded-[2rem] bg-gradient-cta p-5 sm:p-8 text-primary-foreground shadow-glow lg:grid-cols-[repeat(auto-fit,minmax(12rem,1fr))] lg:p-12">
             {stats.map((s) => (
-              <div key={s.label.ru} className="text-center">
+              <div key={s.label.ru} className="text-center max-lg:last:odd:col-span-2">
                 <div className="text-3xl font-extrabold tabular-nums sm:text-4xl lg:text-5xl">
                   <Counter to={s.value} suffix={s.suffix} />
                 </div>

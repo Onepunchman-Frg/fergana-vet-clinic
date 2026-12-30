@@ -58,6 +58,6 @@ export const contacts = {
   mapFallbackQuery: "Fergana, Uzbekistan",
 
   /** Ссылки на карточку клиники в картах («Поделиться»). Кнопки «Все отзывы». */
-  googleBusinessUrl: "",
-  yandexBusinessUrl: "",
+  googleBusinessUrl: "https://maps.app.goo.gl/HVoQWKZHSzJjzMSK9",
+  yandexBusinessUrl: "https://yandex.uz/maps/-/CXxh6AkV",
 };

@@ -1,9 +1,11 @@
-import { GraduationCap, PawPrint } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 
 import { publishedStaff } from "@/data/staff";
 import { useI18n } from "@/i18n";
 
+import { AnimalPrint } from "./AnimalPrint";
 import { Reveal, SectionTitle } from "./shared";
+import { SiteImage } from "./SiteImage";
 
 export function Team() {
   const { t, l } = useI18n();
@@ -24,17 +26,15 @@ export function Team() {
               <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-border/60 bg-card shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-glow">
                 <div className="aspect-[4/3] w-full shrink-0 overflow-hidden bg-gradient-hero">
                   {member.photo ? (
-                    <img
+                    <SiteImage
                       src={member.photo}
                       alt={`${l(member.name)} — ${l(member.position)}`}
-                      width={800}
-                      height={600}
-                      loading="lazy"
+                      sizes="(min-width: 1280px) 384px, (min-width: 640px) 50vw, 100vw"
                       className="h-full w-full object-cover object-top"
                     />
                   ) : (
                     <div className="grid h-full w-full place-items-center">
-                      <PawPrint className="h-16 w-16 text-primary/50" />
+                      <AnimalPrint animal="cat" className="h-20 w-20 text-primary/35" />
                     </div>
                   )}
                 </div>

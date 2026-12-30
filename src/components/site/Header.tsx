@@ -1,4 +1,3 @@
-import { AnimatePresence, motion } from "framer-motion";
 import { Menu, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -102,37 +101,32 @@ export function Header() {
           </div>
         </div>
 
-        <AnimatePresence>
-          {menuOpen && (
-            <motion.nav
-              initial={{ opacity: 0, y: -10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              id="mobile-navigation"
-              aria-label={t.common.mainNavigation}
-              className="mobile-navigation xl:hidden mt-2 rounded-2xl border border-border/60 bg-card p-4 shadow-soft"
-            >
-              <div className="flex flex-col gap-1">
-                {navIds.map((id) => (
-                  <a
-                    key={id}
-                    href={`#${id}`}
-                    onClick={() => setMenuOpen(false)}
-                    className="rounded-xl px-3 py-2.5 text-sm font-medium hover:bg-muted transition-colors"
-                  >
-                    {t.nav[id]}
-                  </a>
-                ))}
+        {menuOpen && (
+          <nav
+            id="mobile-navigation"
+            aria-label={t.common.mainNavigation}
+            className="mobile-navigation animate-in fade-in slide-in-from-top-2 duration-200 xl:hidden mt-2 rounded-2xl border border-border/60 bg-card p-4 shadow-soft"
+          >
+            <div className="flex flex-col gap-1">
+              {navIds.map((id) => (
                 <a
-                  href={telHref(primaryPhone)}
-                  className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-cta px-4 py-3 text-sm font-semibold text-primary-foreground"
+                  key={id}
+                  href={`#${id}`}
+                  onClick={() => setMenuOpen(false)}
+                  className="rounded-xl px-3 py-2.5 text-sm font-medium hover:bg-muted transition-colors"
                 >
-                  <Phone className="h-4 w-4" /> {primaryPhone}
+                  {t.nav[id]}
                 </a>
-              </div>
-            </motion.nav>
-          )}
-        </AnimatePresence>
+              ))}
+              <a
+                href={telHref(primaryPhone)}
+                className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-cta px-4 py-3 text-sm font-semibold text-primary-foreground"
+              >
+                <Phone className="h-4 w-4" /> {primaryPhone}
+              </a>
+            </div>
+          </nav>
+        )}
       </div>
     </header>
   );

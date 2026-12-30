@@ -24,7 +24,7 @@
     "close": "Close",
     "enlarge": "Enlarge",
     "toTop": "Back to top",
-    "writeWhatsapp": "Message us on WhatsApp"
+    "writeTelegram": "Open our Telegram chat"
   },
   "hero": {
     "badge": "A modern veterinary clinic in Fergana",
@@ -33,12 +33,27 @@
     "call": "Call now",
     "book": "Book an appointment",
     "badges": {
-      "experience": { "title": "{years}+ years", "text": "of experience" },
-      "equipment": { "title": "Modern", "text": "equipment" },
-      "care": { "title": "Caring", "text": "approach" }
+      "experience": {
+        "title": "{years}+ years",
+        "text": "of experience"
+      },
+      "equipment": {
+        "title": "Modern",
+        "text": "equipment"
+      },
+      "care": {
+        "title": "Caring",
+        "text": "approach"
+      }
     },
-    "petsCard": { "label": "Pets a year", "value": "{pets}+" },
-    "safetyCard": { "label": "Safety", "value": "Certified" }
+    "petsCard": {
+      "label": "Pets a year",
+      "value": "{pets}+"
+    },
+    "safetyCard": {
+      "label": "Safety",
+      "value": "Certified"
+    }
   },
   "about": {
     "eyebrow": "About the clinic",
@@ -47,10 +62,22 @@
     "text": "We treat every pet as a member of the family. We use modern methods of diagnosis and treatment, keep improving our skills and create a calm, comfortable environment for your companions.",
     "experience": "years of veterinary experience",
     "features": {
-      "care": { "title": "Care", "text": "An individual approach to every animal" },
-      "experience": { "title": "Experience", "text": "Hundreds of successfully treated pets" },
-      "technology": { "title": "Technology", "text": "Modern equipment and methods" },
-      "speed": { "title": "Speed", "text": "Prompt consultations and visits" }
+      "care": {
+        "title": "Care",
+        "text": "An individual approach to every animal"
+      },
+      "experience": {
+        "title": "Experience",
+        "text": "Hundreds of successfully treated pets"
+      },
+      "technology": {
+        "title": "Technology",
+        "text": "Modern equipment and methods"
+      },
+      "speed": {
+        "title": "Speed",
+        "text": "Prompt consultations and visits"
+      }
     }
   },
   "services": {
@@ -85,7 +112,10 @@
         "title": "Accurate diagnostics",
         "text": "Correct diagnoses and effective treatment."
       },
-      "speed": { "title": "Prompt consultations", "text": "Minimum waiting, maximum attention." },
+      "speed": {
+        "title": "Prompt consultations",
+        "text": "Minimum waiting, maximum attention."
+      },
       "comfort": {
         "title": "Comfortable setting",
         "text": "A calm and cosy environment for animals."
@@ -100,14 +130,22 @@
   "gallery": {
     "eyebrow": "Gallery",
     "title": "Take a look inside our *clinic*",
-    "text": "Modern rooms, caring specialists and happy pets."
+    "text": "Modern rooms, caring specialists and happy pets.",
+    "previous": "Previous photo",
+    "next": "Next photo"
   },
   "reviews": {
     "eyebrow": "Reviews",
     "title": "Words of *gratitude* from our clients",
     "rating": "Rating: {rating} out of 5",
-    "source": { "google": "Review on Google Maps", "yandex": "Review on Yandex Maps" },
-    "all": { "google": "All reviews on Google Maps", "yandex": "All reviews on Yandex Maps" }
+    "source": {
+      "google": "Review on Google Maps",
+      "yandex": "Review on Yandex Maps"
+    },
+    "all": {
+      "google": "All reviews on Google Maps",
+      "yandex": "All reviews on Yandex Maps"
+    }
   },
   "faq": {
     "eyebrow": "Questions and answers",
@@ -116,9 +154,9 @@
   "contact": {
     "eyebrow": "Get in touch",
     "title": "Your pet’s health is our top priority",
-    "text": "Call us now or write on WhatsApp. We will answer your questions and help you book a convenient time.",
+    "text": "Call us now or write on Telegram. We will answer your questions and help you book a convenient time.",
     "call": "Call the clinic",
-    "whatsapp": "Open WhatsApp",
+    "telegram": "Open our Telegram chat",
     "directions": "How to find us"
   },
   "map": {

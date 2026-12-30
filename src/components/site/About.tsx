@@ -1,16 +1,18 @@
-import { Activity, Award, Clock, HeartPulse, Stethoscope } from "lucide-react";
+import { CalendarCheck, HandHeart, Medal, Microscope, Stethoscope } from "lucide-react";
 
 import { images } from "@/config/images";
 import { site } from "@/config/site";
 import { useI18n } from "@/i18n";
 
+import { CardPrints } from "./AnimalPrint";
 import { Eyebrow, Reveal } from "./shared";
+import { SiteImage } from "./SiteImage";
 
 const features = [
-  { id: "care", icon: HeartPulse },
-  { id: "experience", icon: Award },
-  { id: "technology", icon: Activity },
-  { id: "speed", icon: Clock },
+  { id: "care", icon: HandHeart },
+  { id: "experience", icon: Medal },
+  { id: "technology", icon: Microscope },
+  { id: "speed", icon: CalendarCheck },
 ] as const;
 
 export function About() {
@@ -19,14 +21,12 @@ export function About() {
     <section id="about" className="relative section-space">
       <div className="site-container">
         <div className="grid min-w-0 items-center gap-10 lg:grid-cols-2 lg:gap-12">
-          <Reveal x={-30} className="relative">
+          <Reveal className="relative">
             <div className="relative aspect-square sm:aspect-[4/3] lg:aspect-square w-full overflow-hidden rounded-[2rem] shadow-soft">
-              <img
+              <SiteImage
                 src={images.about.src}
                 alt={l(images.about.alt)}
-                width={1024}
-                height={1024}
-                loading="lazy"
+                sizes="(min-width: 1280px) 584px, (min-width: 1024px) 48vw, 100vw"
                 className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
               />
             </div>
@@ -38,21 +38,27 @@ export function About() {
             </div>
           </Reveal>
 
-          <Reveal x={30}>
+          <Reveal delay={0.1}>
             <Eyebrow icon={Stethoscope} text={t.about.eyebrow} />
             <h2 className="mt-4 font-display about-title font-bold">{t.about.title}</h2>
             <p className="mt-4 text-lg text-muted-foreground">{t.about.lead}</p>
             <p className="mt-4 text-muted-foreground leading-relaxed">{t.about.text}</p>
 
             <div className="mt-8 grid gap-4 min-[390px]:grid-cols-2">
-              {features.map(({ id, icon: Icon }) => (
+              {features.map(({ id, icon: Icon }, i) => (
                 <div
                   key={id}
-                  className="group rounded-2xl border border-border/60 bg-card p-4 shadow-soft transition-all hover:-translate-y-1 hover:border-primary/40"
+                  className="group relative overflow-hidden rounded-2xl border border-border/60 bg-card p-4 shadow-soft transition-all hover:-translate-y-1 hover:border-primary/40"
                 >
-                  <Icon className="h-5 w-5 text-primary transition-transform group-hover:scale-110" />
-                  <h3 className="mt-2 font-semibold">{t.about.features[id].title}</h3>
-                  <p className="text-sm text-muted-foreground">{t.about.features[id].text}</p>
+                  <CardPrints index={i} single />
+                  <Icon
+                    className="relative h-6 w-6 text-primary transition-transform group-hover:scale-110"
+                    strokeWidth={1.75}
+                  />
+                  <h3 className="relative mt-2 font-semibold">{t.about.features[id].title}</h3>
+                  <p className="relative text-sm text-muted-foreground">
+                    {t.about.features[id].text}
+                  </p>
                 </div>
               ))}
             </div>

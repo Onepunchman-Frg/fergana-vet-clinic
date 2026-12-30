@@ -1,10 +1,9 @@
-import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUp, Phone } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/i18n";
-import { primaryPhone, telHref, whatsappHref } from "@/lib/links";
+import { primaryPhone, telHref, telegramHref } from "@/lib/links";
 
 import { BrandIcon } from "./BrandIcon";
 
@@ -21,15 +20,15 @@ export function FloatingActions() {
 
   return (
     <>
-      {whatsappHref && (
+      {telegramHref && (
         <a
-          href={whatsappHref}
+          href={telegramHref}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={t.common.writeWhatsapp}
-          className="fixed floating-right z-40 grid h-14 w-14 place-items-center rounded-full bg-whatsapp text-primary-foreground shadow-glow animate-pulse-ring transition-transform hover:scale-110"
+          aria-label={t.common.writeTelegram}
+          className="fixed floating-right z-40 grid h-14 w-14 place-items-center rounded-full bg-telegram text-primary-foreground shadow-glow animate-pulse-ring transition-transform hover:scale-110"
         >
-          <BrandIcon name="whatsapp" className="h-7 w-7" />
+          <BrandIcon name="telegram" className="h-7 w-7" />
         </a>
       )}
 
@@ -42,33 +41,24 @@ export function FloatingActions() {
         <Phone className="h-6 w-6" />
       </a>
 
-      <AnimatePresence>
-        {showTop && (
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.8 }}
-            className="fixed floating-top z-40 grid h-12 w-12 place-items-center rounded-full glass text-foreground shadow-soft transition-transform hover:scale-110"
-          >
-            <Button
-              variant="ghost"
-              size="icon"
-              aria-label={t.common.toTop}
-              onClick={() =>
-                window.scrollTo({
-                  top: 0,
-                  behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-                    ? "instant"
-                    : "smooth",
-                })
-              }
-              className="h-full w-full rounded-full"
-            >
-              <ArrowUp className="h-5 w-5 shrink-0" />
-            </Button>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <Button
+        variant="ghost"
+        size="icon"
+        aria-label={t.common.toTop}
+        onClick={() =>
+          window.scrollTo({
+            top: 0,
+            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+              ? "instant"
+              : "smooth",
+          })
+        }
+        className={`fixed floating-top z-40 h-12 w-12 rounded-full glass text-foreground shadow-soft transition-all hover:scale-110 ${
+          showTop ? "" : "invisible scale-75 opacity-0"
+        }`}
+      >
+        <ArrowUp className="size-5!" />
+      </Button>
     </>
   );
 }

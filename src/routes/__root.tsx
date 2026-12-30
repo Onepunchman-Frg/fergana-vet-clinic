@@ -1,8 +1,7 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useEffect } from "react";
 import {
   Outlet,
-  createRootRouteWithContext,
+  createRootRoute,
   useLocation,
   useRouter,
   HeadContent,
@@ -10,11 +9,12 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 
+import { Preloader, preloaderScript } from "@/components/site/Preloader";
 import { dictionaries, languageFromPath, languagePath, LanguageProvider } from "@/i18n";
 
 import { analyticsScript, trackGoals } from "@/lib/analytics";
 
-import appCss from "../styles.css?url";
+import "../styles.css";
 
 function useLanguageFromUrl() {
   return languageFromPath(useLocation({ select: (location) => location.pathname }));
@@ -75,7 +75,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
-export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+export const Route = createRootRoute({
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -83,7 +83,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#4fc0b0" },
     ],
     links: [
-      { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
@@ -97,18 +96,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang={useLanguageFromUrl()}>
+    <html lang={useLanguageFromUrl()} suppressHydrationWarning>
       <head>
         <HeadContent />
         {analyticsScript && (
           <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: analyticsScript }} />
         )}
-        {/* Без JavaScript блоки с анимацией появления должны быть видны. */}
-        <noscript>
-          <style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style>
-        </noscript>
+        <script dangerouslySetInnerHTML={{ __html: preloaderScript }} />
       </head>
       <body>
+        <Preloader />
         {children}
         <Scripts />
       </body>
@@ -117,14 +114,11 @@ function RootShell({ children }: { children: React.ReactNode }) {
 }
 
 function RootComponent() {
-  const { queryClient } = Route.useRouteContext();
   useEffect(trackGoals, []);
 
   return (
-    <QueryClientProvider client={queryClient}>
-      <LanguageProvider lang={useLanguageFromUrl()}>
-        <Outlet />
-      </LanguageProvider>
-    </QueryClientProvider>
+    <LanguageProvider lang={useLanguageFromUrl()}>
+      <Outlet />
+    </LanguageProvider>
   );
 }

@@ -2,7 +2,7 @@ import { Clock, Mail, MapPin, Navigation, PawPrint, Phone } from "lucide-react";
 
 import { contacts } from "@/config/contacts";
 import { useI18n } from "@/i18n";
-import { fullAddress, primaryPhone, telHref, whatsappHref } from "@/lib/links";
+import { fullAddress, primaryPhone, telHref, telegramHref } from "@/lib/links";
 
 import { BrandIcon } from "./BrandIcon";
 import { Reveal } from "./shared";
@@ -87,15 +87,15 @@ export function Contact() {
                 </span>
                 <Arrow />
               </a>
-              {whatsappHref && (
+              {telegramHref && (
                 <a
-                  href={whatsappHref}
+                  href={telegramHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`${actionClass} bg-card text-contact-link shadow-soft hover:scale-[1.01]`}
                 >
                   <span className="flex min-w-0 items-center gap-3 font-semibold">
-                    <BrandIcon name="whatsapp" className="h-5 w-5 shrink-0" /> {t.contact.whatsapp}
+                    <BrandIcon name="telegram" className="h-5 w-5 shrink-0" /> {t.contact.telegram}
                   </span>
                   <Arrow />
                 </a>

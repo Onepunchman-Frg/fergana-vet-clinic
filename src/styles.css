@@ -1,7 +1,12 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
 @import "@fontsource-variable/manrope";
-@source "../src";
+/* Базовые компоненты перечислены поимённо, чтобы не тащить стили неиспользуемых.
+   Понадобится новый из components/ui — добавьте его сюда. */
+@source "../src/components/site";
+@source "../src/routes";
+@source "../src/components/ui/button.tsx";
+@source "../src/components/ui/dialog.tsx";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -33,7 +38,7 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-ring-offset-background: var(--background);
-  --color-whatsapp: oklch(0.72 0.16 145);
+  --color-telegram: oklch(0.66 0.14 237);
   --color-contact-link: oklch(0.4 0.1 180);
   --color-rating: oklch(0.78 0.15 85);
   --color-hero-mist: oklch(0.85 0.1 185 / 0.5);
@@ -180,17 +185,137 @@
 
 @keyframes pulse-ring {
   0% {
-    box-shadow: 0 0 0 0 oklch(0.72 0.16 145 / 0.5);
+    box-shadow: 0 0 0 0 oklch(0.66 0.14 237 / 0.5);
   }
   70% {
-    box-shadow: 0 0 0 18px oklch(0.72 0.16 145 / 0);
+    box-shadow: 0 0 0 18px oklch(0.66 0.14 237 / 0);
   }
   100% {
-    box-shadow: 0 0 0 0 oklch(0.72 0.16 145 / 0);
+    box-shadow: 0 0 0 0 oklch(0.66 0.14 237 / 0);
   }
 }
 .animate-pulse-ring {
   animation: pulse-ring 2.2s infinite;
+}
+
+/* Появление блоков при прокрутке: useReveal.ts */
+[data-reveal] {
+  transition:
+    opacity 0.6s ease-out,
+    translate 0.6s ease-out;
+}
+[data-reveal][data-hidden] {
+  opacity: 0;
+  translate: 0 24px;
+}
+
+/* Лёгкий сдвиг фото на первом экране. Где не поддерживается — фото просто на месте. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-parallax {
+      animation: hero-parallax linear both;
+      animation-timeline: scroll();
+      animation-range: 0 100vh;
+    }
+  }
+}
+@keyframes hero-parallax {
+  to {
+    transform: translateY(50px);
+  }
+}
+
+/* Следы животных в углу карточек */
+.card-prints {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.card-prints svg {
+  position: absolute;
+  opacity: 0.07;
+  transition:
+    opacity 0.35s ease-out,
+    scale 0.35s ease-out;
+}
+.card-prints svg:first-child:not(:last-child) {
+  top: 3.25rem;
+  right: 3.75rem;
+  width: 2rem;
+  rotate: 14deg;
+}
+.card-prints svg:last-child {
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 3rem;
+  rotate: 24deg;
+}
+@media (hover: hover) {
+  .card-prints svg {
+    opacity: 0;
+    scale: 0.7;
+  }
+  .group:hover > .card-prints svg {
+    opacity: 0.22;
+    scale: 1;
+  }
+  .group:hover > .card-prints svg:last-child {
+    transition-delay: 0.16s;
+  }
+}
+
+/* Прелоадер: только при первом открытии за визит */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--background);
+  color: var(--primary);
+  pointer-events: none;
+  animation: preloader-out 0.35s ease-in 0.75s forwards;
+}
+.preloader svg {
+  width: 1.5rem;
+  rotate: 78deg;
+  translate: 0 -0.55rem;
+  opacity: 0;
+  animation: preloader-step 0.3s ease-out forwards;
+}
+.preloader svg:nth-child(even) {
+  rotate: 102deg;
+  translate: 0 0.55rem;
+}
+.preloader svg:nth-child(2) {
+  animation-delay: 0.14s;
+}
+.preloader svg:nth-child(3) {
+  animation-delay: 0.28s;
+}
+.preloader svg:nth-child(4) {
+  animation-delay: 0.42s;
+}
+@keyframes preloader-step {
+  to {
+    opacity: 0.6;
+  }
+}
+@keyframes preloader-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+html[data-visited] .preloader {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .preloader {
+    display: none;
+  }
 }
 
 /* Shared sizing preserves the existing one-page visual identity. */
@@ -280,12 +405,19 @@
   display: block;
   width: 100%;
   min-height: 0;
-  max-height: calc(100dvh - 6rem);
+  max-height: calc(100dvh - 9rem);
   object-fit: contain;
 }
 .clinic-site a:focus-visible {
   outline: 2px solid var(--ring);
   outline-offset: 4px;
+}
+/* На телефонах большие размытые пятна не двигаются: это бережёт батарею. */
+@media (max-width: 1023px) {
+  .animate-float-slow,
+  .animate-float-reverse {
+    animation: none;
+  }
 }
 @media (min-width: 640px) {
   .site-container {

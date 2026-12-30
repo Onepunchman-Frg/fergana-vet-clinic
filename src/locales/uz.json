@@ -24,7 +24,7 @@
     "close": "Yopish",
     "enlarge": "Kattalashtirish",
     "toTop": "Yuqoriga",
-    "writeWhatsapp": "WhatsApp orqali yozish"
+    "writeTelegram": "Telegram chatini ochish"
   },
   "hero": {
     "badge": "Farg‘onadagi zamonaviy veterinariya klinikasi",
@@ -33,12 +33,27 @@
     "call": "Hozir qo‘ng‘iroq qiling",
     "book": "Qabulga yozilish",
     "badges": {
-      "experience": { "title": "{years}+ yil", "text": "tajriba" },
-      "equipment": { "title": "Zamonaviy", "text": "uskunalar" },
-      "care": { "title": "G‘amxo‘r", "text": "yondashuv" }
+      "experience": {
+        "title": "{years}+ yil",
+        "text": "tajriba"
+      },
+      "equipment": {
+        "title": "Zamonaviy",
+        "text": "uskunalar"
+      },
+      "care": {
+        "title": "G‘amxo‘r",
+        "text": "yondashuv"
+      }
     },
-    "petsCard": { "label": "Yiliga hayvonlar", "value": "{pets}+" },
-    "safetyCard": { "label": "Xavfsizlik", "value": "Sertifikatlangan" }
+    "petsCard": {
+      "label": "Yiliga hayvonlar",
+      "value": "{pets}+"
+    },
+    "safetyCard": {
+      "label": "Xavfsizlik",
+      "value": "Sertifikatlangan"
+    }
   },
   "about": {
     "eyebrow": "Klinika haqida",
@@ -47,10 +62,22 @@
     "text": "Biz har bir hayvonga oila a’zosidek munosabatda bo‘lamiz. Zamonaviy diagnostika va davolash usullaridan foydalanamiz, malakamizni doimiy oshirib boramiz hamda sevimli hayvonlaringiz uchun qulay va osoyishta muhit yaratamiz.",
     "experience": "yillik veterinariya tajribasi",
     "features": {
-      "care": { "title": "G‘amxo‘rlik", "text": "Har bir hayvonga individual yondashuv" },
-      "experience": { "title": "Tajriba", "text": "Muvaffaqiyatli davolangan yuzlab hayvonlar" },
-      "technology": { "title": "Texnologiyalar", "text": "Zamonaviy uskuna va usullar" },
-      "speed": { "title": "Tezkorlik", "text": "Tezkor maslahat va qabul" }
+      "care": {
+        "title": "G‘amxo‘rlik",
+        "text": "Har bir hayvonga individual yondashuv"
+      },
+      "experience": {
+        "title": "Tajriba",
+        "text": "Muvaffaqiyatli davolangan yuzlab hayvonlar"
+      },
+      "technology": {
+        "title": "Texnologiyalar",
+        "text": "Zamonaviy uskuna va usullar"
+      },
+      "speed": {
+        "title": "Tezkorlik",
+        "text": "Tezkor maslahat va qabul"
+      }
     }
   },
   "services": {
@@ -77,13 +104,22 @@
         "title": "Zamonaviy uskunalar",
         "text": "UTT, rentgen va laboratoriya tekshiruvlari."
       },
-      "care": { "title": "G‘amxo‘r yondashuv", "text": "Har bir hayvonga o‘zimiznikidek e’tibor." },
+      "care": {
+        "title": "G‘amxo‘r yondashuv",
+        "text": "Har bir hayvonga o‘zimiznikidek e’tibor."
+      },
       "diagnostics": {
         "title": "Aniq diagnostika",
         "text": "To‘g‘ri tashxis va samarali davolash."
       },
-      "speed": { "title": "Tezkor maslahatlar", "text": "Kam kutish, ko‘p e’tibor." },
-      "comfort": { "title": "Qulay muhit", "text": "Hayvonlar uchun osoyishta va shinam sharoit." }
+      "speed": {
+        "title": "Tezkor maslahatlar",
+        "text": "Kam kutish, ko‘p e’tibor."
+      },
+      "comfort": {
+        "title": "Qulay muhit",
+        "text": "Hayvonlar uchun osoyishta va shinam sharoit."
+      }
     }
   },
   "team": {
@@ -94,13 +130,18 @@
   "gallery": {
     "eyebrow": "Galereya",
     "title": "*Klinikamizga* nazar tashlang",
-    "text": "Zamonaviy xonalar, g‘amxo‘r mutaxassislar va baxtli hayvonlar."
+    "text": "Zamonaviy xonalar, g‘amxo‘r mutaxassislar va baxtli hayvonlar.",
+    "previous": "Oldingi surat",
+    "next": "Keyingi surat"
   },
   "reviews": {
     "eyebrow": "Sharhlar",
     "title": "Mijozlarimizning *minnatdorchilik* so‘zlari",
     "rating": "Baho: 5 dan {rating}",
-    "source": { "google": "Google Maps’dagi sharh", "yandex": "Yandex Xaritalardagi sharh" },
+    "source": {
+      "google": "Google Maps’dagi sharh",
+      "yandex": "Yandex Xaritalardagi sharh"
+    },
     "all": {
       "google": "Google Maps’dagi barcha sharhlar",
       "yandex": "Yandex Xaritalardagi barcha sharhlar"
@@ -113,9 +154,9 @@
   "contact": {
     "eyebrow": "Biz bilan bog‘laning",
     "title": "Hayvoningiz salomatligi — bizning asosiy ustuvorligimiz",
-    "text": "Hoziroq qo‘ng‘iroq qiling yoki WhatsApp orqali yozing — barcha savollarga javob beramiz va qulay vaqtga yozilishga yordam beramiz.",
+    "text": "Hoziroq qo‘ng‘iroq qiling yoki Telegram orqali yozing — barcha savollarga javob beramiz va qulay vaqtga yozilishga yordam beramiz.",
     "call": "Klinikaga qo‘ng‘iroq qilish",
-    "whatsapp": "WhatsApp’ni ochish",
+    "telegram": "Telegram chatini ochish",
     "directions": "Qanday borish mumkin"
   },
   "map": {

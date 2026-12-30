@@ -7,15 +7,16 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 import { languages } from "./src/i18n/types";
+import { siteImages } from "./scripts/images";
 import { seoFiles } from "./scripts/seo-files";
 
 // Сайт собирается в готовые HTML-файлы (dist/client): серверная часть не нужна,
 // поэтому он работает и на обычном хостинге, и на Vercel.
 export default defineConfig({
   nitro: false,
-  plugins: [seoFiles()],
+  plugins: [siteImages(), seoFiles()],
   tanstackStart: {
-    server: { entry: "server" },
+    server: { entry: "server", build: { inlineCss: true } },
     pages: languages.map((lang) => ({ path: lang === "ru" ? "/" : `/${lang}` })),
     prerender: { enabled: true, crawlLinks: false, failOnError: true },
   },

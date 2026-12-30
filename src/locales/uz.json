@@ -5,8 +5,7 @@
   },
   "nav": {
     "about": "Klinika haqida",
-    "services": "Xizmatlar",
-    "prices": "Narxlar",
+    "services": "Xizmatlar va narxlar",
     "why": "Afzalliklar",
     "team": "Shifokorlar",
     "gallery": "Galereya",
@@ -81,16 +80,17 @@
     }
   },
   "services": {
-    "eyebrow": "Xizmatlarimiz",
+    "eyebrow": "Xizmatlar va narxlar",
     "title": "To‘liq *veterinariya yordami*",
     "text": "Hayvonlaringiz salomatligi uchun zarur bo‘lgan hamma narsa — bir joyda."
   },
   "prices": {
-    "title": "Narxlar ro‘yxati",
     "text": "Yakuniy narxni shifokor ko‘rikdan so‘ng aytadi.",
     "onRequest": "Narxi so‘rov bo‘yicha",
     "from": "{price}dan",
-    "currency": "so‘m"
+    "currency": "so‘m",
+    "cost": "Narxi",
+    "more": "Yana narxlar"
   },
   "why": {
     "eyebrow": "Nega bizni tanlashadi",

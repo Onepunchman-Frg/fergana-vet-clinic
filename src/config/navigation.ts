@@ -5,7 +5,6 @@
 export const navigation = [
   "about",
   "services",
-  "prices",
   "why",
   "team",
   "gallery",

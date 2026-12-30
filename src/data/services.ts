@@ -59,7 +59,7 @@ export const services: Service[] = [
       uz: "Individual jadval asosida barcha turdagi emlashlar.",
       en: "A full range of vaccinations on an individual schedule.",
     },
-    prices: [{ name: { ru: "Прививка", uz: "Emlash", en: "Vaccination" }, price: null }],
+    prices: [{ name: { ru: "Прививка", uz: "Emlash", en: "Vaccination" }, price: { from: 180000, to: 280000 } }],
   },
   {
     icon: "surgery",
@@ -105,7 +105,7 @@ export const services: Service[] = [
       uz: "Aniq tasvir uchun raqamli rentgen.",
       en: "Digital X-ray for precise imaging.",
     },
-    prices: [{ name: { ru: "Рентген", uz: "Rentgen", en: "X-ray" }, price: null }],
+    prices: [{ name: { ru: "Рентген", uz: "Rentgen", en: "X-ray" }, price: { from: 100000 } }],
   },
   {
     icon: "ultrasound",
@@ -118,7 +118,7 @@ export const services: Service[] = [
     prices: [
       {
         name: { ru: "УЗИ", uz: "Ultratovush tekshiruvi", en: "Ultrasound examination" },
-        price: null,
+        price: { from: 100000 },
       },
     ],
   },

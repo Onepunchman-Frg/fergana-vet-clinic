@@ -5,8 +5,7 @@
   },
   "nav": {
     "about": "About",
-    "services": "Services",
-    "prices": "Prices",
+    "services": "Services & prices",
     "why": "Why us",
     "team": "Our vets",
     "gallery": "Gallery",
@@ -81,16 +80,17 @@
     }
   },
   "services": {
-    "eyebrow": "Our services",
+    "eyebrow": "Services & prices",
     "title": "A full range of *veterinary care*",
     "text": "Everything your pets need to stay healthy, in one place."
   },
   "prices": {
-    "title": "Price list",
     "text": "The vet will confirm the final cost after an examination.",
     "onRequest": "Price on request",
     "from": "from {price}",
-    "currency": "UZS"
+    "currency": "UZS",
+    "cost": "Cost",
+    "more": "More prices"
   },
   "why": {
     "eyebrow": "Why choose us",

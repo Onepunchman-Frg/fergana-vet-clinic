@@ -3,7 +3,7 @@ import { services, type ServiceIcon } from "@/data/services";
 import { useI18n } from "@/i18n";
 
 import { CardPrints } from "./AnimalPrint";
-import { PriceList } from "./PriceList";
+import { ServicePrices } from "./ServicePrices";
 import { Reveal, SectionTitle } from "./shared";
 import {
   LabIcon,
@@ -42,16 +42,17 @@ export function Services() {
               <Reveal key={service.icon} delay={i * 0.06} className="h-full">
                 <div className="group relative h-full overflow-hidden rounded-3xl border border-border/60 bg-card p-5 sm:p-7 shadow-soft transition-all duration-500 hover:-translate-y-2 hover:shadow-glow hover:border-primary/40">
                   <CardPrints index={i} />
-                  <div className="relative">
+                  <div className="relative flex h-full flex-col items-start">
                     <div className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-cta text-primary-foreground shadow-soft transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
                       <Icon className="h-8 w-8" />
                     </div>
                     <h3 className="mt-5 text-xl font-bold">{l(service.title)}</h3>
                     <p className="mt-2 text-muted-foreground">{l(service.description)}</p>
+                    <ServicePrices service={service} />
                     <Button
                       asChild
                       variant="link"
-                      className="mt-5 h-auto justify-start p-0 font-semibold text-primary [@media(hover:hover)]:opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
+                      className="mt-5 h-auto justify-start p-0 font-semibold text-primary"
                     >
                       <a href="#contact">
                         {t.common.book}{" "}
@@ -70,7 +71,9 @@ export function Services() {
           })}
         </div>
 
-        <PriceList />
+        <p className="mt-8 text-center text-sm text-muted-foreground text-balance">
+          {t.prices.text}
+        </p>
       </div>
     </section>
   );

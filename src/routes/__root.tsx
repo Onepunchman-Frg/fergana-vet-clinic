@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { useEffect } from "react";
 import {
   Outlet,
   createRootRouteWithContext,
@@ -10,6 +11,8 @@ import {
 } from "@tanstack/react-router";
 
 import { dictionaries, languageFromPath, languagePath, LanguageProvider } from "@/i18n";
+
+import { analyticsScript, trackGoals } from "@/lib/analytics";
 
 import appCss from "../styles.css?url";
 
@@ -97,6 +100,9 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang={useLanguageFromUrl()}>
       <head>
         <HeadContent />
+        {analyticsScript && (
+          <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: analyticsScript }} />
+        )}
         {/* Без JavaScript блоки с анимацией появления должны быть видны. */}
         <noscript>
           <style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style>
@@ -112,6 +118,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useEffect(trackGoals, []);
 
   return (
     <QueryClientProvider client={queryClient}>

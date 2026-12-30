@@ -59,7 +59,12 @@ export const services: Service[] = [
       uz: "Individual jadval asosida barcha turdagi emlashlar.",
       en: "A full range of vaccinations on an individual schedule.",
     },
-    prices: [{ name: { ru: "Прививка", uz: "Emlash", en: "Vaccination" }, price: { from: 180000, to: 280000 } }],
+    prices: [
+      {
+        name: { ru: "Прививка", uz: "Emlash", en: "Vaccination" },
+        price: { from: 180000, to: 280000 },
+      },
+    ],
   },
   {
     icon: "surgery",

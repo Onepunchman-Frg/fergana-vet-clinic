@@ -32,10 +32,10 @@ export const contacts = {
    * ⚠️ ЗАПОЛНИТЬ: улица и дом. null = показывать только город.
    * Пример: { ru: "ул. …, 1", uz: "… ko‘chasi, 1", en: "1 … Street" }
    */
-  street: { 
-    ru: "ул. Сахибкирана Тимура, 53", 
-    uz: "Sohibqiron Temur ko‘chasi, 53", 
-    en: "53 Sahibqiran Timur Street" 
+  street: {
+    ru: "ул. Сахибкирана Тимура, 53",
+    uz: "Sohibqiron Temur ko‘chasi, 53",
+    en: "53 Sahibqiran Timur Street",
   } satisfies Localized | null,
 
   /**
@@ -52,7 +52,7 @@ export const contacts = {
    * Как узнать: правый клик по зданию в Google Maps → первая строка меню.
    * Пример формата: { lat: 40.123456, lng: 71.123456 }
    */
-  coordinates: null as { lat: 40.375310; lng: 71.784320 } | null,
+  coordinates: { lat: 40.37531, lng: 71.78432 } as { lat: number; lng: number } | null,
 
   /** Что искать на картах, пока координаты не указаны. */
   mapFallbackQuery: "Fergana, Uzbekistan",

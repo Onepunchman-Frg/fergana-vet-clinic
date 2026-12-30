@@ -1,7 +1,7 @@
 import { analytics } from "@/config/analytics";
 import { site } from "@/config/site";
 
-import { googleMapsHref, yandexMapsHref } from "./links";
+import { googleMapsHref, telegramHref, yandexMapsHref } from "./links";
 
 const { yandexMetrikaId, googleTagManagerId } = analytics;
 const siteHost = site.url.replace(/^https?:\/\//, "");
@@ -17,10 +17,11 @@ export const analyticsScript =
     : null;
 
 /** Идентификаторы целей. Такие же должны быть в Метрике («JavaScript-событие»). */
-type Goal = "call" | "whatsapp" | "map";
+type Goal = "call" | "telegram" | "whatsapp" | "map";
 
 function goalForLink(href: string): Goal | null {
   if (href.startsWith("tel:")) return "call";
+  if (href === telegramHref) return "telegram";
   if (href.startsWith("https://wa.me/")) return "whatsapp";
   if (href === googleMapsHref || href === yandexMapsHref) return "map";
   return null;

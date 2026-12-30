@@ -1,27 +1,27 @@
-import {
-  Activity,
-  FlaskConical,
-  HeartPulse,
-  Scan,
-  Stethoscope,
-  Syringe,
-  type LucideIcon,
-} from "lucide-react";
-
 import { Button } from "@/components/ui/button";
 import { services, type ServiceIcon } from "@/data/services";
 import { useI18n } from "@/i18n";
 
+import { CardPrints } from "./AnimalPrint";
 import { PriceList } from "./PriceList";
 import { Reveal, SectionTitle } from "./shared";
+import {
+  LabIcon,
+  SurgeryIcon,
+  TreatmentIcon,
+  UltrasoundIcon,
+  VaccineIcon,
+  XrayIcon,
+  type VetIcon,
+} from "./VetIcons";
 
-export const serviceIcons: Record<ServiceIcon, LucideIcon> = {
-  treatment: Stethoscope,
-  vaccine: Syringe,
-  surgery: HeartPulse,
-  lab: FlaskConical,
-  xray: Scan,
-  ultrasound: Activity,
+const serviceIcons: Record<ServiceIcon, VetIcon> = {
+  treatment: TreatmentIcon,
+  vaccine: VaccineIcon,
+  surgery: SurgeryIcon,
+  lab: LabIcon,
+  xray: XrayIcon,
+  ultrasound: UltrasoundIcon,
 };
 
 export function Services() {
@@ -41,10 +41,10 @@ export function Services() {
             return (
               <Reveal key={service.icon} delay={i * 0.06} className="h-full">
                 <div className="group relative h-full overflow-hidden rounded-3xl border border-border/60 bg-card p-5 sm:p-7 shadow-soft transition-all duration-500 hover:-translate-y-2 hover:shadow-glow hover:border-primary/40">
-                  <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-gradient-cta opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-30" />
+                  <CardPrints index={i} />
                   <div className="relative">
                     <div className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-cta text-primary-foreground shadow-soft transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
-                      <Icon className="h-6 w-6" />
+                      <Icon className="h-8 w-8" />
                     </div>
                     <h3 className="mt-5 text-xl font-bold">{l(service.title)}</h3>
                     <p className="mt-2 text-muted-foreground">{l(service.description)}</p>

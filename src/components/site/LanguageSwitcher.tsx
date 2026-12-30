@@ -13,7 +13,7 @@ export function LanguageSwitcher() {
           href={languagePath(code)}
           hrefLang={code}
           lang={code}
-          aria-label={names[code]}
+          title={names[code]}
           aria-current={code === lang ? "true" : undefined}
           onClick={(event) => {
             // Остаёмся в том же разделе после смены языка.

@@ -1,33 +1,28 @@
-import { motion } from "framer-motion";
 import { PawPrint, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 
 import { site } from "@/config/site";
 
-/** Плавное появление блока при прокрутке. */
+import { AnimalPrint } from "./AnimalPrint";
+
+/** Плавное появление блока при прокрутке (см. useReveal.ts). delay — в секундах. */
 export function Reveal({
   children,
   className,
   delay = 0,
-  x = 0,
-  y = x ? 0 : 24,
 }: {
   children: ReactNode;
   className?: string;
   delay?: number;
-  x?: number;
-  y?: number;
 }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, x, y }}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.6, delay }}
+    <div
+      data-reveal
+      style={delay ? { transitionDelay: `${delay}s` } : undefined}
       className={className}
     >
       {children}
-    </motion.div>
+    </div>
   );
 }
 
@@ -52,7 +47,7 @@ export function Accent({
 export function Eyebrow({ icon: Icon = PawPrint, text }: { icon?: LucideIcon; text: string }) {
   return (
     <span className="inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-xs font-semibold uppercase tracking-wider text-secondary-foreground">
-      <Icon className="h-3.5 w-3.5 shrink-0" />
+      <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
       {text}
     </span>
   );
@@ -86,7 +81,7 @@ export function Logo({ className = "h-9 w-9" }: { className?: string }) {
     <span
       className={`${className} grid shrink-0 place-items-center rounded-xl bg-gradient-cta text-primary-foreground shadow-soft transition-transform group-hover:scale-110`}
     >
-      <PawPrint className="h-5 w-5 shrink-0" />
+      <AnimalPrint animal="cat" className="h-[62%] w-[62%]" />
     </span>
   );
 }

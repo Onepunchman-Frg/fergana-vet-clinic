@@ -1,43 +1,29 @@
-import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import {
-  Activity,
-  Award,
-  Calendar,
-  HeartPulse,
-  PawPrint,
-  Phone,
-  ShieldCheck,
-  Sparkles,
-} from "lucide-react";
-import { useRef } from "react";
+import { Calendar, HandHeart, Medal, Microscope, Phone, ShieldCheck, Sparkles } from "lucide-react";
 
 import { images } from "@/config/images";
 import { useI18n } from "@/i18n";
 import { primaryPhone, telHref } from "@/lib/links";
 
+import { AnimalPrint } from "./AnimalPrint";
 import { Accent } from "./shared";
+import { SiteImage } from "./SiteImage";
 
 const badges = [
-  { id: "experience", icon: Award },
-  { id: "equipment", icon: Activity },
-  { id: "care", icon: HeartPulse },
+  { id: "experience", icon: Medal },
+  { id: "equipment", icon: Microscope },
+  { id: "care", icon: HandHeart },
 ] as const;
 
 /*
- * Первый экран анимируется через CSS, а не через framer-motion:
+ * Первый экран анимируется только через CSS:
  * так он виден сразу, не дожидаясь загрузки JavaScript.
  */
 export function Hero() {
   const { t, l } = useI18n();
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const reducedMotion = useReducedMotion();
-  const y = useTransform(scrollYProgress, [0, 1], [0, 50]);
 
   return (
     <section
       id="top"
-      ref={ref}
       className="relative isolate overflow-hidden pt-32 pb-16 sm:pb-20 lg:pt-40 lg:pb-28"
     >
       {/* gradient background */}
@@ -105,17 +91,13 @@ export function Hero() {
             </div>
           </div>
 
-          <motion.div
-            style={{ y: reducedMotion ? 0 : y }}
-            className="relative mx-auto w-full max-w-2xl lg:max-w-none"
-          >
+          <div className="hero-parallax relative mx-auto w-full max-w-2xl lg:max-w-none">
             <div className="relative aspect-[4/3] lg:aspect-[5/6] w-full overflow-hidden rounded-[2rem] shadow-glow">
-              <img
+              <SiteImage
                 src={images.hero.src}
                 alt={l(images.hero.alt)}
-                width={1600}
-                height={900}
-                fetchPriority="high"
+                priority
+                sizes="(min-width: 1280px) 1100px, (min-width: 1024px) 85vw, (min-width: 672px) 672px, 100vw"
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-linear-to-t from-image-shade to-transparent" />
@@ -124,7 +106,7 @@ export function Hero() {
             <div className="absolute left-3 top-4 glass rounded-2xl p-3 shadow-soft sm:left-4">
               <div className="flex items-center gap-2">
                 <div className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-pet-badge">
-                  <PawPrint className="h-4 w-4 text-pet-badge-foreground" />
+                  <AnimalPrint animal="dog" className="h-5 w-5 text-pet-badge-foreground" />
                 </div>
                 <div>
                   <div className="text-xs text-muted-foreground">{t.hero.petsCard.label}</div>
@@ -144,7 +126,7 @@ export function Hero() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

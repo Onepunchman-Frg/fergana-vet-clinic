@@ -14,9 +14,9 @@ export const faq: FaqItem[] = [
       en: "How do I book an appointment?",
     },
     answer: {
-      ru: "Позвоните нам или напишите в WhatsApp — поможем выбрать удобное время.",
-      uz: "Bizga qo‘ng‘iroq qiling yoki WhatsApp orqali yozing — qulay vaqtni tanlashga yordam beramiz.",
-      en: "Call us or write on WhatsApp and we will help you choose a convenient time.",
+      ru: "Позвоните нам или напишите в Telegram — поможем выбрать удобное время.",
+      uz: "Bizga qo‘ng‘iroq qiling yoki Telegram orqali yozing — qulay vaqtni tanlashga yordam beramiz.",
+      en: "Call us or write on Telegram and we will help you choose a convenient time.",
     },
   },
   {

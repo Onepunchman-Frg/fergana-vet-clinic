@@ -5,6 +5,7 @@ const digits = (phone: string) => phone.replace(/\D/g, "");
 
 export const telHref = (phone: string) => `tel:+${digits(phone)}`;
 export const primaryPhone = contacts.phones[0];
+export const telegramHref = contacts.telegram || null;
 export const whatsappHref = contacts.whatsapp ? `https://wa.me/${digits(contacts.whatsapp)}` : null;
 
 const point = contacts.coordinates && `${contacts.coordinates.lat},${contacts.coordinates.lng}`;
